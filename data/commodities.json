@@ -1,0 +1,134 @@
+[
+  {
+    "id": "cocoa-beans",
+    "name": "Cocoa Beans",
+    "slug": "cocoa-beans",
+    "description": "Premium quality fermented dried cocoa beans, sourced directly from verified farms in Western Nigeria. Ideal for chocolate production.",
+    "origin": "Nigeria (Ondo/Osun State)",
+    "image": "/images/cocoa_beans.png",
+    "specs": {
+      "Bean Count": "100/100g",
+      "Moisture Content": "< 7.5%",
+      "Moldy Beans": "< 3%",
+      "Slatey Beans": "< 3%",
+      "Insect Damaged": "< 1%"
+    },
+    "logistics": {
+      "Packaging": "65kg Jute Bags",
+      "Container Load": "Approx 25 MT per 40ft Container",
+      "Port of Loading": "Lagos (Apapa/Tincan)",
+      "Lead Time": "14-21 Days"
+    },
+    "moq": "1 Container (25 MT)"
+  },
+  {
+    "id": "shea-butter",
+    "name": "Shea Butter",
+    "slug": "shea-butter",
+    "description": "Unrefined Grade A Shea Butter, handcrafted using traditional methods. Rich in vitamins A, E, and F. Perfect for cosmetics and skincare.",
+    "origin": "Nigeria (Niger/Kwara State)",
+    "image": "/images/shea_butter.png",
+    "specs": {
+      "Grade": "A (Unrefined)",
+      "Free Fatty Acids": "< 1%",
+      "Moisture Content": "< 0.5%",
+      "Melting Point": "32-45°C",
+      "Color": "Ivory / Off-White"
+    },
+    "logistics": {
+      "Packaging": "20kg/25kg Cartons or Plastic Buckets",
+      "Container Load": "Approx 18 MT per 20ft Container",
+      "Port of Loading": "Lagos (Apapa/Tincan)",
+      "Lead Time": "21-30 Days"
+    },
+    "moq": "5 MT"
+  },
+  {
+    "id": "cashew-nuts",
+    "name": "Raw Cashew Nuts (RCN)",
+    "slug": "cashew-nuts",
+    "description": "High-quality raw cashew nuts in shell. Excellent kernel output ratio (KOR) and low moisture content.",
+    "origin": "Nigeria (Ogbomosho/Kogi)",
+    "image": "/images/cashew_nuts.png",
+    "specs": {
+      "Nut Count": "170-190 / kg",
+      "Outturn (KOR)": "48-52 lbs",
+      "Moisture Content": "< 10%",
+      "Defective Nuts": "< 10%",
+      "Foreign Matter": "< 0.5%"
+    },
+    "logistics": {
+      "Packaging": "80kg Jute Bags",
+      "Container Load": "Approx 17 MT per 20ft Container",
+      "Port of Loading": "Lagos (Apapa/Tincan)",
+      "Lead Time": "14-21 Days"
+    },
+    "moq": "1 Container (17 MT)"
+  },
+  {
+    "id": "dried-ginger",
+    "name": "Dried Split Ginger",
+    "slug": "dried-ginger",
+    "description": "Sun-dried split ginger rhizomes with strong aroma and pungency. Cleaned and free from mold.",
+    "origin": "Nigeria (Kaduna State)",
+    "image": "/images/ginger.png",
+    "specs": {
+      "Moisture Content": "< 10%",
+      "Oil Content": "> 2%",
+      "Impurities": "< 2%",
+      "Admixture": "< 1%",
+      "Appearance": "Clean, Golden/Brown"
+    },
+    "logistics": {
+      "Packaging": "40kg Polypropylene Bags",
+      "Container Load": "Approx 23 MT per 40ft Container",
+      "Port of Loading": "Lagos (Apapa/Tincan)",
+      "Lead Time": "21-30 Days"
+    },
+    "moq": "1 Container (13 MT for 20ft)"
+  },
+  {
+    "id": "hibiscus",
+    "name": "Dried Hibiscus Flower",
+    "slug": "hibiscus",
+    "description": "Premium dried hibiscus sabdariffa flowers. Deep red color, suitable for tea and beverage production.",
+    "origin": "Nigeria (Jigawa/Kano State)",
+    "image": "/images/hibiscus.png",
+    "specs": {
+      "Moisture Content": "< 12%",
+      "Total Ash": "< 10%",
+      "Acid Insoluble Ash": "< 1.5%",
+      "Broken Flowers": "< 5%",
+      "Foreign Matter": "< 2%"
+    },
+    "logistics": {
+      "Packaging": "25kg Polypropylene Bags",
+      "Container Load": "Approx 12 MT per 40ft HC Container",
+      "Port of Loading": "Lagos (Apapa/Tincan)",
+      "Lead Time": "21-30 Days"
+    },
+    "moq": "1 Container (12 MT)"
+  },
+  {
+    "id": "sesame-seeds",
+    "name": "Sesame Seeds",
+    "slug": "sesame-seeds",
+    "description": "Cleaned white/whitish sesame seeds. High oil content and purity. Widely used in bakery and confectionery.",
+    "origin": "Nigeria (Benue/Nasarawa State)",
+    "image": "/images/sesame_seeds.png",
+    "specs": {
+      "Purity": "> 99%",
+      "Oil Content": "> 50%",
+      "Moisture Content": "< 6%",
+      "Admixture": "< 1%",
+      "FFA": "< 2%"
+    },
+    "logistics": {
+      "Packaging": "50kg Polypropylene Bags",
+      "Container Load": "Approx 19 MT per 20ft Container",
+      "Port of Loading": "Lagos (Apapa/Tincan)",
+      "Lead Time": "14-21 Days"
+    },
+    "moq": "1 Container (19 MT)"
+  }
+]
