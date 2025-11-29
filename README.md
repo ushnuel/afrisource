@@ -10,15 +10,6 @@ A modern, high-performance web application for sourcing and exporting premium Af
 - **Responsive Design**: Fully responsive UI built with Tailwind CSS for a premium experience on all devices.
 - **SEO Optimized**: Built with Next.js App Router for optimal performance and search engine visibility.
 
-## 🛠️ Tech Stack
-
-- **Framework**: [Next.js 15+](https://nextjs.org/) (App Router)
-- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
-- **Icons**: [Lucide React](https://lucide.dev/)
-- **Forms**: React Hook Form
-- **Scheduling**: React Calendly
-- **Language**: TypeScript
-
 ## 🏁 Getting Started
 
 ### Prerequisites
@@ -32,7 +23,6 @@ A modern, high-performance web application for sourcing and exporting premium Af
 
    ```bash
    git clone <repository-url>
-   cd web
    ```
 
 2. **Install dependencies**
