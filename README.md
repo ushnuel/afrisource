@@ -1,36 +1,67 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Afrisource - Agricultural Commodities Export Platform
 
-## Getting Started
+A modern, high-performance web application for sourcing and exporting premium African agricultural commodities. This platform connects international buyers with verified suppliers of Cocoa Beans, Shea Butter, Cashew Nuts, Ginger, Hibiscus, and Sesame Seeds.
 
-First, run the development server:
+## 🚀 Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **Dynamic Commodity Catalog**: Detailed product pages with specifications, logistics info, and image galleries.
+- **Quote Request System**: Streamlined form for buyers to request quotes (FOB/CIF) with specific requirements.
+- **Appointment Scheduling**: Integrated Calendly widget for booking discovery calls directly with the sourcing team.
+- **Responsive Design**: Fully responsive UI built with Tailwind CSS for a premium experience on all devices.
+- **SEO Optimized**: Built with Next.js App Router for optimal performance and search engine visibility.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🛠️ Tech Stack
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Framework**: [Next.js 15+](https://nextjs.org/) (App Router)
+- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **Forms**: React Hook Form
+- **Scheduling**: React Calendly
+- **Language**: TypeScript
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🏁 Getting Started
 
-## Learn More
+### Prerequisites
 
-To learn more about Next.js, take a look at the following resources:
+- Node.js 18+ installed
+- npm or yarn
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Installation
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. **Clone the repository**
 
-## Deploy on Vercel
+   ```bash
+   git clone <repository-url>
+   cd web
+   ```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+2. **Install dependencies**
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+   ```bash
+   npm install
+   ```
+
+3. **Environment Setup**
+   Create a `.env.local` file in the root directory based on `.env.example`:
+
+   ```bash
+   cp .env.example .env.local
+   ```
+
+   Update the variables in `.env.local`:
+   - `NEXT_PUBLIC_CALENDLY_URL`: Your Calendly scheduling link (e.g., `https://calendly.com/your-username/event-type`)
+   - `GOOGLE_SHEET_ID`: Your Google Sheet ID
+   - `GOOGLE_PRIVATE_KEY`: Your Google Private Key
+   - `GOOGLE_SERVICE_ACCOUNT_EMAIL`: Your Google Service Account Email
+
+4. **Run the development server**
+
+   ```bash
+   npm run dev
+   ```
+
+   Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+
+## 📄 License
+
+This project is proprietary and confidential.
